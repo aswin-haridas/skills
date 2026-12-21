@@ -5,7 +5,7 @@
     {
       "name": "ux-skills",
       "source": "./",
-      "description": "animate-this-app + check-user-experience"
+      "description": "animate-this-app + check-user-experience + toast"
     }
   ]
 }
